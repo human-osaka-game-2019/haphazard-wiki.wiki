@@ -29,4 +29,4 @@ Issueのコメント記入欄で時間関係のコマンドが打てる。
 
 - その他コマンド  
 時間トラッキング以外にも色々コマンドがあるみたい。  
-[スラッシュコマンド活用術](https://qiita.com/ijoji/items/9a9cbddd4751eb7cd448)
+参考:[スラッシュコマンド活用術](https://qiita.com/ijoji/items/9a9cbddd4751eb7cd448)
