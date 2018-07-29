@@ -1,3 +1,7 @@
+- Markdownの方言について  
+基本的にGitHub Flavored Markdownと同じっぽい？  
+https://gitlab.com/help/user/markdown.md
+
 - Board  
 「課題」の中にある、Trelloみたいなカンバンツール。  
 ここに追加すると即Issueにも追加される。  
