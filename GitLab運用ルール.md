@@ -44,7 +44,6 @@ Issueの担当者が決まり、コードに変更を加えることになった
 6. 依頼されたメンバーは最終レビューを行ない、問題無ければmasterにmerge！
 
 参考:  
-[Work in ProgressパターンによるPull Requestを利用した開発フロー](https://qiita.com/numa08/items/b676e38e3dbabfd39d18)
-
-[GitLabでタイトルにWIP:を付けるとマージボタンをdisableにすることができる]
+- [Work in ProgressパターンによるPull Requestを利用した開発フロー](https://qiita.com/numa08/items/b676e38e3dbabfd39d18)
+- [GitLabでタイトルにWIP:を付けるとマージボタンをdisableにすることができる]
 (https://qiita.com/akatsuki174/items/cf8b70d2462539a08589)
