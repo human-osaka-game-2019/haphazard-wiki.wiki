@@ -6,3 +6,6 @@
 - [開発環境](開発環境)
 - [GitLab運用ルール](GitLab運用ルール)
 - [GitLabの機能について](Gitlabの機能について)
+
+## 技術情報
+- [UniRx](UniRx)
