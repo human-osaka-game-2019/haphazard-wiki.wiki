@@ -26,6 +26,9 @@
 - MergeRequestについて記載(項目のみ)
 ```
 
+emoji prefixの採用を予定しています。  
+コミットコメント入力時に迷わないように、[コミットメッセージのテンプレート](https://gist.github.com/taishi-matsumura/4d3843abb33fa832afe74abd914cc668)を設定してください。
+
 ## Merge Request(MR)
 GitHubのPull Requestに相当。  
 コードに変更を加える際はいきなりmasterを弄るのではなく、Issue単位で作業ブランチを作ってそこにpushするようにします。  
