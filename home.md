@@ -10,3 +10,6 @@
 
 ## 技術情報
 - [UniRx](UniRx)
+
+## ReleaseNote
+- [ReleaseNote_20181121]
