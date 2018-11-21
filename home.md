@@ -12,4 +12,4 @@
 - [UniRx](UniRx)
 
 ## ReleaseNote
-- [ReleaseNote_20181121]
+- [2018/11/21](ReleaseNote_20181121)
