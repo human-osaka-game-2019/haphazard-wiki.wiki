@@ -46,3 +46,7 @@ private void func() {
 UniRxのデバッグはDo()メソッドばかり出てくるが、一時的な状況確認にはDebug()拡張メソッドが便利。  
 Subscribe, OnNext, OnCompleteが発行されたタイミングでログ出力が行われます。  
 [C#練習日記 - UniRx: Debug() 拡張メソッド](http://noriok.hatenadiary.jp/entry/2018/09/07/234618)
+
+## ストリーム合成
+ストリーム合成は以下のページの説明がわかりやすい。  
+[LIGHT11-【Unity】【UniRx】ストリームの合成方法まとめ](http://light11.hatenadiary.com/entry/2018/11/20/225152)
