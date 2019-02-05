@@ -7,6 +7,7 @@
 - [GitLab運用ルール](GitLab運用ルール)
 - [GitLabの機能について](Gitlabの機能について)
 - [コーディング規約](コーディング規約)
+- バグレポは[こちら](https://gitlab.com/masters2018/haphazard/issues/new?issue[title]=%E3%80%90%E7%99%BA%E7%94%9F%E3%81%97%E3%81%9F%E3%82%B7%E3%83%BC%E3%83%B3%E3%80%91%E3%83%90%E3%82%B0%E6%A6%82%E8%A6%81)から
 
 ## 手順書
 - [フィールド作成手順](フィールド作成手順)
