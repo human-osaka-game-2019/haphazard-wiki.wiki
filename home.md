@@ -22,3 +22,6 @@
 
 ## ReleaseNote
 - [2018/11/21](ReleaseNote_20181121)
+
+## プレゼン動画
+[![thumbnail](uploads/2a80d0f9bb725a9db2cc35e992c5552e/thumbnail.png)](https://drive.google.com/file/d/1p0sQ_BKEfykAwEj7D6YHRKBUTn2MJ3_6/view?usp=sharing)
